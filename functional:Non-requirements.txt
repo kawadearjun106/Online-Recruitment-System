@@ -1,0 +1,35 @@
+1. Functional Requirements (FR)
+
+These are the specific tasks your Java program will perform.
+
+FR1: User Authentication: The system shall allow users to register and log in as either a Candidate or a Recruiter.
+
+FR2: Profile Management: Candidates shall be able to create and edit their profile details (Name, Contact, Skills).
+
+FR3: Add Resume: The system shall allow Candidates to add their resume (either by entering text or providing a local file path).
+
+FR4: Job Posting: Recruiters shall be able to add, view, and delete job openings (Job Title, Description, Requirements).
+
+FR5: Job Search & View: Candidates shall be able to view all available job postings.
+
+FR6: Apply for Job: Candidates shall be able to apply for a specific job using their stored profile and resume.
+
+FR-07 (Updated): View Applicants: Recruiters shall be able to view a list of all candidates who have applied for their specific jobs, including their basic info and resume text.
+
+FR-08 (NEW): Update Application Status: The system shall allow Recruiters to change the status of a candidate's application (e.g., from "Pending" to "Selected" or "Rejected").
+
+FR-09 (NEW): View Application Status: Candidates shall be able to log in and view the current status of the jobs they have applied for to see if they were selected.
+
+2. Non-Functional Requirements (NFR)
+
+These describe the quality and constraints of your Java application.
+
+NFR1: Usability (Simple Interface): The system should provide a clear menu-driven interface (e.g., "Press 1 to View Jobs") that is easy for a student to navigate.
+
+NFR2: Data Persistence: All data (Users, Jobs, Applications) must be stored in a local SQL database (like MySQL) so it isn't lost when the program closes.
+
+NFR3: Error Handling: The Java application should handle "Invalid Input" (e.g., entering text where a number is expected) without crashing.
+
+NFR4: Performance: The system should process and display job search results in under 1 second since it is running locally.
+
+NFR5: Security (Basic): Passwords should not be displayed in plain text on the screen during entry (if using a GUI) or should at least be validated for minimum length.
